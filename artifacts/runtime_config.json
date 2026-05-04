@@ -1,0 +1,20 @@
+{
+  "features": [
+    "gap_z",
+    "size_log_diff",
+    "density_z",
+    "acceleration",
+    "instabilitychurn_ratio",
+    "overlap_ratio",
+    "new_ratio",
+    "churn_spike",
+    "burst_churn_flag"
+  ],
+  "threshold": 0.2531055176550583,
+  "score_min": -0.08731757432815335,
+  "score_max": 0.38971048705558653,
+  "package_score_weights": {
+    "mean_score": 0.6,
+    "top_mean": 0.4
+  }
+}
